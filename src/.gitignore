@@ -1,0 +1,33 @@
+
+# Ignore everything inside data/
+data/*
+
+# ...except this file so folder is kept
+!data/.gitkeep
+
+# --- Python ignores ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
